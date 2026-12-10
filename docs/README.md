@@ -1,6 +1,6 @@
-# GraphOne documentation library
+# SignalForge AI documentation library
 
-GraphOne AI Signal Pipeline · Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev)
+SignalForge AI · Brajesh Kumar · [brajesh31-dev](https://github.com/brajesh31-dev)
 
 Start with the [project README](../README.md), then select a guide according to the work you need to perform.
 

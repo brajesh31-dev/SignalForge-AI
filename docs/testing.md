@@ -22,4 +22,4 @@ python -m pytest tests/test_orchestrator.py tests/test_export.py -q
 | Provider fallback | test_orchestrator.py |
 | Canonical entities | test_resolver.py |
 
-Use the [CI workflow history](https://github.com/brajesh31-dev/graphone-ai-signal-pipeline/actions/workflows/ci.yml) as evidence for the specific commit. A green unit-test run does not establish live crawler availability, provider accuracy, browser compatibility on every OS, or production throughput. Use authorized credentials for separate smoke tests and do not upload real datasets as CI artifacts.
+Use the [CI workflow history](https://github.com/brajesh31-dev/SignalForge-AI/actions/workflows/ci.yml) as evidence for the specific commit. A green unit-test run does not establish live crawler availability, provider accuracy, browser compatibility on every OS, or production throughput. Use authorized credentials for separate smoke tests and do not upload real datasets as CI artifacts.

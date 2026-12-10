@@ -1,6 +1,6 @@
 # LLM gateway
 
-GraphOne uses structured source fields and deterministic rules first, then optional model inference for missing classification or summary fields. The provider chain is assembled from available environment configuration. Gemini is followed by configured Groq tiers, optional GitHub Models, and OpenRouter. Model names may change upstream; see [configuration](configuration.md).
+SignalForge AI uses structured source fields and deterministic rules first, then optional model inference for missing classification or summary fields. The provider chain is assembled from available environment configuration. Gemini is followed by configured Groq tiers, optional GitHub Models, and OpenRouter. Model names may change upstream; see [configuration](configuration.md).
 
 ~~~mermaid
 flowchart TD

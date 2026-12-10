@@ -1,6 +1,6 @@
 # Discoverability and branding
 
-Canonical project name: GraphOne AI Signal Pipeline. Maintainer: Brajesh Kumar. Historical handle: brajesh31. Current GitHub handle: brajesh31-dev. Portfolio: https://brajesh31.com/.
+Canonical project name: SignalForge AI. Maintainer: Brajesh Kumar. Historical handle: brajesh31. Current GitHub handle: brajesh31-dev. Portfolio: https://brajesh31.com/.
 
 | Surface | Identity source |
 | --- | --- |
@@ -14,4 +14,4 @@ Suggested repository description: Async Python AI ecosystem signal ingestion, en
 
 Suggested GitHub topics: python, asyncio, ai, data-engineering, data-pipeline, web-scraping, entity-resolution, sqlite, llm, pytest, brajesh31, brajesh31-dev.
 
-Apply these in the repository About settings if not already present. No web landing page is implemented, so HTML canonical tags, sitemap and robots files are not appropriate here. Search ranking, indexing and social-card appearance are not guaranteed. Keep identifiers consistent and avoid keyword stuffing or misleading metrics.
+Apply these in the repository About settings if not already present. The static showcase in site/ uses canonical metadata and can be published using GitHub Pages. It is not a live ingestion service. Search ranking, indexing and social-card appearance are not guaranteed. Keep identifiers consistent and avoid keyword stuffing or misleading metrics.
