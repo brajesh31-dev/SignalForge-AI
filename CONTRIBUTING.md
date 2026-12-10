@@ -1,0 +1,3 @@
+# Contributing
+
+Create a local environment, install requirements, and run `python -m pytest`. Add mocked tests for new crawlers and provider behavior; never require production credentials for unit tests. Keep changes focused and review source terms before adding integrations. Document configuration, schema changes and migration requirements. Do not commit credentials, collected private data, caches or generated exports. Submit changes with a clear description, verification results and known limitations. Contributions and redistribution are subject to the rights held in the original project; no new license is implied by this guide.
