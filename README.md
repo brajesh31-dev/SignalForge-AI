@@ -405,6 +405,7 @@ python -m pytest tests/test_orchestrator.py tests/test_resolver.py tests/test_ex
 | Automation | Purpose |
 | --- | --- |
 | Python CI | Compilation and unit/regression tests |
+| Deploy project showcase | Validate a restricted static artifact and publish to GitHub Pages once enabled |
 | Dependabot configuration | Weekly dependency and GitHub Actions update checks |
 | CODEOWNERS | Maintainer review ownership |
 | Issue and PR templates | Reproducible, privacy-aware contributions |
@@ -413,7 +414,7 @@ See [testing guide](docs/testing.md) and [Actions history](https://github.com/br
 
 ## Execution and deployment
 
-Run from a verified source checkout on an authorized workstation or managed Python worker. No hosted web UI, GitHub Pages deployment or package registry release is implied. Live collection must be configured separately from automated tests. Use a local scheduler or controlled service only after reviewing concurrency, backups, source access and credentials.
+Run from a verified source checkout on an authorized workstation or managed Python worker. The static project showcase lives in [site/](site/). It describes the pipeline, but does not execute live crawlers or expose collected data. GitHub Pages deployment requires enabling the Actions publishing source in repository settings; the intended public URL is https://brajesh31-dev.github.io/SignalForge-AI/. No live ingestion service or package registry release is implied. Live collection must be configured separately from automated tests. Use a local scheduler or controlled service only after reviewing concurrency, backups, source access and credentials.
 
 Regenerate the architecture assets if you intentionally change the source diagram or document:
 
