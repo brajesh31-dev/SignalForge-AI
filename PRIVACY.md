@@ -1,6 +1,6 @@
 # Privacy and data handling
 
-GraphOne, maintained by Brajesh Kumar, is a local-first ingestion program, not a hosted user account service. Operators choose the data sources, providers and export destinations.
+SignalForge AI, maintained by Brajesh Kumar, is a local-first ingestion program, not a hosted user account service. Operators choose the data sources, providers and export destinations.
 
 | Boundary | Data and controls |
 | --- | --- |

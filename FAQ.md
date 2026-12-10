@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-**Is GraphOne a web app?** No. The current project is a Python CLI that writes local SQLite data and CSVs, with optional Google Sheets export.
+**Is SignalForge AI a web app?** No. The current project is a Python CLI that writes local SQLite data and CSVs, with optional Google Sheets export.
 
 **Can I use it without a model key?** Local tests and CSV export do not require one. Some crawlers use structured data and rules first; model-assisted work needs a configured provider and may be incomplete without one.
 

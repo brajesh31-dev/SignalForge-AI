@@ -1,28 +1,28 @@
-# GraphOne AI Signal Pipeline
+# SignalForge AI
 
 <p align="center">
-  <img src="assets/branding/banner.svg" alt="GraphOne AI Signal Pipeline by Brajesh Kumar — collect, normalize, resolve and export AI ecosystem signals" width="100%">
+  <img src="assets/branding/banner.svg" alt="SignalForge AI by Brajesh Kumar — collect, normalize, resolve and export AI ecosystem signals" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/brajesh31-dev/graphone-ai-signal-pipeline/actions/workflows/ci.yml"><img alt="Python CI" src="https://github.com/brajesh31-dev/graphone-ai-signal-pipeline/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/brajesh31-dev/SignalForge-AI/actions/workflows/ci.yml"><img alt="Python CI" src="https://github.com/brajesh31-dev/SignalForge-AI/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
   <a href="INSTALLATION.md"><img alt="Python 3.11 and 3.12" src="https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?logo=python&logoColor=white"></a>
   <a href="docs/data-schema.md"><img alt="Schema 1.0" src="https://img.shields.io/badge/Schema-1.0-0891b2"></a>
   <a href="docs/pipeline.md"><img alt="SQLite" src="https://img.shields.io/badge/Storage-SQLite-003B57?logo=sqlite"></a>
 </p>
 
-<p align="center"><strong>AI ecosystem intelligence through structured, asynchronous data engineering.</strong></p>
+<p align="center"><strong>AI Ecosystem Intelligence Engine — collect, normalize, resolve and export.</strong></p>
 
 <p align="center">
 <a href="https://brajesh31.com/">Portfolio</a> ·
 <a href="https://github.com/brajesh31-dev">Brajesh Kumar on GitHub</a> ·
 <a href="docs/README.md">Documentation</a> ·
 <a href="INSTALLATION.md">Quick start</a> ·
-<a href="https://github.com/brajesh31-dev/graphone-ai-signal-pipeline/issues">Issues</a>
+<a href="https://github.com/brajesh31-dev/SignalForge-AI/issues">Issues</a>
 </p>
 
-GraphOne is an asynchronous Python ingestion pipeline that discovers AI startups, products, research papers, jobs and news; validates and normalizes data; resolves company identities; filters recent signals; and exports structured records to CSV or Google Sheets. It is developed and maintained by **Brajesh Kumar**, previously known as **brajesh31**, publishing as **brajesh31-dev**.
+SignalForge AI is an asynchronous Python ingestion pipeline that discovers AI startups, products, research papers, jobs and news; validates and normalizes data; resolves company identities; filters recent signals; and exports structured records to CSV or Google Sheets. It is developed and maintained by **Brajesh Kumar**, previously known as **brajesh31**, publishing as **brajesh31-dev**.
 
 The software prioritizes source-provided facts over model inference. Local SQLite persists records, checkpoints and model cache entries; external model providers fill selected information gaps. It is a CLI engineering project, not a hosted dashboard or distributed production service.
 
@@ -55,7 +55,7 @@ The software prioritizes source-provided facts over model inference. Local SQLit
 
 ## Project overview
 
-Collecting useful AI ecosystem signals requires reconciling different source formats, publication dates, company aliases, missing fields and changing upstream quotas. GraphOne treats those as engineering boundaries rather than asking an LLM to invent a uniform answer. It normalizes known facts into a versioned schema, records entity resolution decisions, and uses optional model enrichment only when necessary.
+Collecting useful AI ecosystem signals requires reconciling different source formats, publication dates, company aliases, missing fields and changing upstream quotas. SignalForge AI treats those as engineering boundaries rather than asking an LLM to invent a uniform answer. It normalizes known facts into a versioned schema, records entity resolution decisions, and uses optional model enrichment only when necessary.
 
 | Engineering objective | Implementation |
 | --- | --- |
@@ -113,9 +113,9 @@ The all command executes the five base verticals sequentially; each crawler mana
 
 ### Distributed scale design (proposed)
 
-![Proposed GraphOne architecture with distributed queues, workers and PostgreSQL storage; not the current SQLite implementation](docs/architecture.png)
+![Proposed SignalForge AI architecture with distributed queues, workers and PostgreSQL storage; not the current SQLite implementation](docs/architecture.png)
 
-The original architecture document proposes queue-based partitioning, distributed deduplication, PostgreSQL JSONB and additional graph/vector capabilities for a 500,000-record design target. Those components are not implemented today. See [architecture design](docs/architecture.md), [diagram source](docs/architecture.mmd) and the [architecture PDF](architecture.pdf). The [pipeline guide](docs/pipeline.md) documents current code.
+The retained architecture artifacts predate the SignalForge AI rebrand. The original architecture document proposes queue-based partitioning, distributed deduplication, PostgreSQL JSONB and additional graph/vector capabilities for a 500,000-record design target. Those components are not implemented today. See [architecture design](docs/architecture.md), [diagram source](docs/architecture.mmd) and the [architecture PDF](architecture.pdf). The [pipeline guide](docs/pipeline.md) documents current code.
 
 ## Technology stack
 
@@ -188,8 +188,8 @@ See [requirements.txt](requirements.txt) for the dependency declaration. Provide
 Use Python 3.11 or 3.12, matching the CI matrix. A browser binary is required only for browser-based collection and documentation rendering.
 
 ~~~bash
-git clone https://github.com/brajesh31-dev/graphone-ai-signal-pipeline.git
-cd graphone-ai-signal-pipeline
+git clone https://github.com/brajesh31-dev/SignalForge-AI.git
+cd SignalForge-AI
 python -m venv .venv
 ~~~
 
@@ -355,7 +355,7 @@ Canonical-URL hashing and banded 64-bit simhash help detect duplicates. This doe
 
 ## Reliability and performance
 
-GraphOne combines per-domain rate controls, asynchronous I/O, retry handling and checkpoint state. SQLite uses WAL where supported, and storage is serialized through the Database interface. Keep a single coordinated local database deployment; do not infer multi-node safety from the architecture proposal.
+SignalForge AI combines per-domain rate controls, asynchronous I/O, retry handling and checkpoint state. SQLite uses WAL where supported, and storage is serialized through the Database interface. Keep a single coordinated local database deployment; do not infer multi-node safety from the architecture proposal.
 
 | Operational signal | Interpret it as |
 | --- | --- |
@@ -409,7 +409,7 @@ python -m pytest tests/test_orchestrator.py tests/test_resolver.py tests/test_ex
 | CODEOWNERS | Maintainer review ownership |
 | Issue and PR templates | Reproducible, privacy-aware contributions |
 
-See [testing guide](docs/testing.md) and [Actions history](https://github.com/brajesh31-dev/graphone-ai-signal-pipeline/actions).
+See [testing guide](docs/testing.md) and [Actions history](https://github.com/brajesh31-dev/SignalForge-AI/actions).
 
 ## Execution and deployment
 
@@ -475,7 +475,7 @@ Review [contribution guidelines](CONTRIBUTING.md), [code of conduct](CODE_OF_CON
 | GitHub | [brajesh31-dev](https://github.com/brajesh31-dev) |
 | Previous handle | brajesh31 |
 | Portfolio | [brajesh31.com](https://brajesh31.com/) |
-| Project | [GraphOne AI Signal Pipeline](https://github.com/brajesh31-dev/graphone-ai-signal-pipeline) |
+| Project | [SignalForge AI](https://github.com/brajesh31-dev/SignalForge-AI) |
 
 See [AUTHORS.md](AUTHORS.md), [MAINTAINERS.md](MAINTAINERS.md) and [CITATION.cff](CITATION.cff) for attribution and citation. GitHub may display the integration identity for automated commits; commit metadata is not rewritten.
 
@@ -483,4 +483,4 @@ See [AUTHORS.md](AUTHORS.md), [MAINTAINERS.md](MAINTAINERS.md) and [CITATION.cff
 
 MIT — Copyright (c) 2026 Brajesh Kumar. See [LICENSE](LICENSE). External sources, article contents, research authorship, dependencies and provider outputs remain subject to their applicable terms and rights.
 
-<p align="center"><strong>GraphOne AI Signal Pipeline · Brajesh Kumar · brajesh31-dev</strong></p>
+<p align="center"><strong>SignalForge AI · Brajesh Kumar · brajesh31-dev</strong></p>

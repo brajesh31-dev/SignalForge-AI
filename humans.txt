@@ -1,9 +1,9 @@
 /* PROJECT */
-Name: GraphOne AI Signal Pipeline
+Name: SignalForge AI
 Maintainer: Brajesh Kumar
 GitHub: https://github.com/brajesh31-dev
 Previous handle: brajesh31
 Portfolio: https://brajesh31.com/
-Repository: https://github.com/brajesh31-dev/graphone-ai-signal-pipeline
+Repository: https://github.com/brajesh31-dev/SignalForge-AI
 License: MIT
 Stack: Python, asyncio, SQLite, Pydantic, HTTPX, Playwright, pytest

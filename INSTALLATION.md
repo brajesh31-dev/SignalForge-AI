@@ -7,8 +7,8 @@ Python 3.11 or 3.12 (CI matrix), Git, a writable local data directory and networ
 ## Windows PowerShell
 
 ~~~powershell
-git clone https://github.com/brajesh31-dev/graphone-ai-signal-pipeline.git
-cd graphone-ai-signal-pipeline
+git clone https://github.com/brajesh31-dev/SignalForge-AI.git
+cd SignalForge-AI
 py -3.11 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe -m playwright install chromium
@@ -19,8 +19,8 @@ Copy-Item .env.example .env
 ## Linux / macOS
 
 ~~~bash
-git clone https://github.com/brajesh31-dev/graphone-ai-signal-pipeline.git
-cd graphone-ai-signal-pipeline
+git clone https://github.com/brajesh31-dev/SignalForge-AI.git
+cd SignalForge-AI
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
