@@ -1,0 +1,28 @@
+.env
+.venv/
+__pycache__/
+data/*.db
+service_account.json
+.pytest_cache/
+
+# credentials
+*.json.key
+geometric-shine-*.json
+*service-account*.json
+credentials*.json
+.env.*
+!.env.example
+data/export/
+data/*.log
+
+# Local build and test artifacts
+*.py[cod]
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+data/*.db-wal
+data/*.db-shm
