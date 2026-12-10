@@ -1,6 +1,6 @@
 # Testing and compatibility
 
-The Python CI workflow installs requirements, compiles src, scripts and tests, and runs pytest on Python 3.11 and 3.12 on Ubuntu. The repository includes 13 test modules named test_*.py. Local browser and live provider demos are separate checks.
+The Python CI workflow installs requirements, compiles src, scripts and tests, and runs pytest on Python 3.11 and 3.12 on Ubuntu. The repository includes 12 test modules named test_*.py. Local browser and live provider demos are separate checks.
 
 ~~~bash
 python -m pip check
