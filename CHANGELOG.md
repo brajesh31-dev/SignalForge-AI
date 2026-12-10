@@ -5,8 +5,9 @@ All project changes are documented here. Maintainer: Brajesh Kumar (brajesh31-de
 ## Unreleased
 
 ### Added
+- Rebrand the project and repository as SignalForge AI; synchronize canonical repository links.
 - Complete import of source modules, tests, configuration and original architecture assets.
-- GraphOne branding banner, maintainer identity, citation metadata and CLI description.
+- SignalForge AI branding banner, maintainer identity, citation metadata and CLI description.
 - Expanded README, installation, configuration, architecture, pipeline, data schema, LLM, operations, testing, deployment, troubleshooting and governance documentation.
 - GitHub issue and pull request templates, CODEOWNERS and Dependabot configuration.
 - Python CI for versions 3.11 and 3.12.

@@ -1,6 +1,6 @@
 # Security policy
 
-GraphOne AI Signal Pipeline — maintained by [Brajesh Kumar](https://github.com/brajesh31-dev).
+SignalForge AI — maintained by [Brajesh Kumar](https://github.com/brajesh31-dev).
 
 ## Supported versions
 

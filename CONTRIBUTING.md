@@ -1,6 +1,6 @@
-# Contributing to GraphOne
+# Contributing to SignalForge AI
 
-Thank you for contributing to GraphOne AI Signal Pipeline, maintained by [Brajesh Kumar](https://github.com/brajesh31-dev). Read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md) first.
+Thank you for contributing to SignalForge AI, maintained by [Brajesh Kumar](https://github.com/brajesh31-dev). Read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md) first.
 
 ## Development workflow
 

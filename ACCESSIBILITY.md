@@ -1,6 +1,6 @@
 # Accessibility
 
-GraphOne AI Signal Pipeline is primarily a CLI and documentation project. The maintainer aims for clear commands, usable error messages, meaningful Markdown headings and descriptive text alternatives.
+SignalForge AI is primarily a CLI and documentation project. The maintainer aims for clear commands, usable error messages, meaningful Markdown headings and descriptive text alternatives.
 
 ## Review checklist
 

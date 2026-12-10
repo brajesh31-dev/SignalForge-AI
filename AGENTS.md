@@ -1,6 +1,6 @@
 # Repository engineering instructions
 
-Keep GraphOne's functional contracts stable. Maintain Brajesh Kumar branding and canonical repository links; do not invent attribution or overwrite third-party notices. Keep recordType, schemaVersion, checkpoint keys and CLI options compatible unless an explicitly documented migration changes them.
+Keep SignalForge AI's functional contracts stable. Maintain Brajesh Kumar branding and canonical repository links; do not invent attribution or overwrite third-party notices. Keep recordType, schemaVersion, checkpoint keys and CLI options compatible unless an explicitly documented migration changes them.
 
 - Add targeted tests for behavior changes; default tests should not use live credentials.
 - Run python -m compileall -q src scripts tests and python -m pytest -q.

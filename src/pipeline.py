@@ -146,8 +146,8 @@ RUNNERS = {"startups": run_startups, "papers": run_papers, "products": run_produ
 async def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         prog="src.pipeline",
-        description="GraphOne AI Signal Pipeline — by Brajesh Kumar (brajesh31-dev)",
-        epilog="Documentation: https://github.com/brajesh31-dev/graphone-ai-signal-pipeline",
+        description="SignalForge AI — by Brajesh Kumar (brajesh31-dev)",
+        epilog="Documentation: https://github.com/brajesh31-dev/SignalForge-AI",
     )
     ap.add_argument("--vertical", required=True, choices=VERTICALS + ["product_sites", "product_directory", "export", "all"])
     ap.add_argument("--limit", type=int, default=None, help="collection target for supported verticals (not a universal cap)")
