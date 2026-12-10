@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SignalForge AI | Brajesh Kumar — AI Ecosystem Intelligence Engine</title>
+<meta name="description" content="SignalForge AI by Brajesh Kumar: asynchronous Python data ingestion, entity resolution, freshness filtering and structured AI ecosystem intelligence.">
+<meta name="author" content="Brajesh Kumar">
+<link rel="canonical" href="https://brajesh31-dev.github.io/SignalForge-AI/">
+<meta property="og:title" content="SignalForge AI by Brajesh Kumar">
+<meta property="og:description" content="Collect, normalize, resolve and export AI ecosystem signals.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brajesh31-dev.github.io/SignalForge-AI/">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"SignalForge AI","description":"Asynchronous Python AI ecosystem intelligence engine","codeRepository":"https://github.com/brajesh31-dev/SignalForge-AI","programmingLanguage":"Python","license":"https://opensource.org/license/mit","author":{"@type":"Person","name":"Brajesh Kumar","alternateName":["brajesh31","brajesh31-dev"],"url":"https://brajesh31.com/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main navigation"><a class="brand" href="./"><span class="mark">SF</span> SignalForge AI</a><div class="navlinks"><a href="#architecture">Architecture</a><a href="#coverage">Coverage</a><a href="#start">Quick start</a><a href="https://github.com/brajesh31-dev/SignalForge-AI">GitHub ↗</a></div></nav></header>
+<main id="main">
+<section class="hero"><div><p class="eyebrow">BRAJESH KUMAR / AI ENGINEERING</p><h1>Turn raw signals into <span>structured intelligence.</span></h1><p class="intro">An asynchronous Python engine for discovering, normalizing and resolving AI ecosystem signals — from startups and research to products, jobs and news.</p><div class="actions"><a class="primary" href="https://github.com/brajesh31-dev/SignalForge-AI">Explore source code ↗</a><a class="secondary" href="#start">Get started</a></div><p class="note">Open-source software · MIT license · Local-first execution</p></div>
+<div class="terminal"><div class="terminal-bar"><span>● ● ●</span> &nbsp; signalforge / pipeline</div><div class="terminal-content"><p class="muted"># Conceptual pipeline</p><p><b>01</b> &nbsp; Collect source records</p><p><b>02</b> &nbsp; Normalize and validate</p><p><b>03</b> &nbsp; Resolve entities + dedup</p><p><b>04</b> &nbsp; Optional LLM enrichment</p><p><b>05</b> &nbsp; Persist in SQLite</p><p><b>06</b> &nbsp; Export structured signals</p><p class="muted">No live data or credentials on this page.</p></div></div></section>
+<section class="metrics" aria-label="Implemented capabilities"><div><strong>05</strong><span>Primary ingestion verticals</span></div><div><strong>06</strong><span>Export tables</span></div><div><strong>1.0</strong><span>Record schema</span></div><div><strong>24h</strong><span>Jobs/news freshness window</span></div></section>
+<section id="architecture"><p class="eyebrow">01 / SYSTEM DESIGN</p><h2>Engineered for reliable ingestion</h2><p>Structured data first. Model assistance only for selected gaps. The current implementation uses local SQLite, not a distributed production database.</p><div class="flow" aria-label="Sources, fetch, normalize, enrich, persist, export"><span>Sources</span><i>→</i><span>Async fetch</span><i>→</i><span>Normalize</span><i>→</i><span>Resolve</span><i>→</i><span>SQLite</span><i>→</i><span>Export</span></div><div class="cards"><article><h3>Fault-tolerant collection</h3><p>Bounded retries, per-domain rate controls and checkpoints.</p></article><article><h3>Identity &amp; freshness</h3><p>Domain-aware entity matching, URL hashes, content simhash and UTC date handling.</p></article><article><h3>Optional LLM gateway</h3><p>Configured provider fallback, batching, token budgeting and caching.</p></article></div><a class="textlink" href="https://github.com/brajesh31-dev/SignalForge-AI/blob/main/docs/pipeline.md">Read the architecture guide ↗</a></section>
+<section id="coverage"><p class="eyebrow">02 / SIGNAL COVERAGE</p><h2>Five perspectives on the AI ecosystem</h2><div class="cards coverage"><article><span class="eyebrow">01</span><h3>Startups</h3><p>Company metadata and AI classification.</p></article><article><span class="eyebrow">02</span><h3>Products</h3><p>Product discovery and pricing evidence.</p></article><article><span class="eyebrow">03</span><h3>Research</h3><p>Paper metadata and associated repositories.</p></article><article><span class="eyebrow">04</span><h3>Jobs</h3><p>Recent roles and remote-work signals.</p></article><article><span class="eyebrow">05</span><h3>News</h3><p>Recent articles, summaries and entities.</p></article><article><span class="eyebrow">OUTPUT</span><h3>Structured exports</h3><p>Six CSV tables and optional Google Sheets.</p></article></div></section>
+<section id="start"><p class="eyebrow">03 / DEVELOPER WORKFLOW</p><h2>Run locally</h2><p>Use Python 3.11 or 3.12 and an isolated environment. See the installation guide for OS-specific commands.</p><pre><code>git clone https://github.com/brajesh31-dev/SignalForge-AI.git
+cd SignalForge-AI
+python -m venv .venv
+# Activate your environment before installing
+python -m pip install -r requirements.txt
+python -m pytest -q
+python -m src.pipeline --vertical export --dry-run</code></pre><p>Live collection requires authorized source access and optional provider credentials. This static site does not run crawlers, models or exports.</p><a class="primary" href="https://github.com/brajesh31-dev/SignalForge-AI/blob/main/INSTALLATION.md">Installation guide ↗</a></section>
+<section class="closing"><p class="eyebrow">04 / PROJECT OWNER</p><h2>Built by Brajesh Kumar.</h2><p>AI engineering · data pipelines · developer tooling</p><a href="https://brajesh31.com/">Portfolio ↗</a> &nbsp; <a href="https://github.com/brajesh31-dev">GitHub ↗</a> &nbsp; <a href="https://github.com/brajesh31-dev/SignalForge-AI/tree/main/docs">Documentation ↗</a></section>
+</main><footer><span>SignalForge AI · Brajesh Kumar · brajesh31-dev</span><a href="https://github.com/brajesh31-dev/SignalForge-AI/blob/main/LICENSE">MIT License</a></footer>
+</body></html>
