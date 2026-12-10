@@ -1,0 +1,3 @@
+# Security policy
+
+Report suspected vulnerabilities privately to the repository maintainer via a private security advisory when available. Do not post credentials, private records or exploit payloads in public issues. Include reproduction steps, impact and affected versions. Rotate any exposed tokens and revoke compromised service-account credentials. Keep `.env` and credential JSON outside version control. Use least-privilege tokens and dedicated spreadsheets. Review outbound URL fetching, third-party content, model inputs and exported data before deployment. This project has not undergone a full security audit.
