@@ -1,0 +1,86 @@
+name: Deploy project showcase
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '.github/workflows/deploy-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: signalforge-pages
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate static showcase and public artifact
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          import json
+          root = Path("site")
+          expected = {"index.html", "style.css", "icon.svg", "robots.txt", "sitemap.xml"}
+          assert {p.name for p in root.iterdir()} == expected, "Unexpected public artifact contents"
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids = set()
+                  self.fragments = []
+                  self.h1 = 0
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == "h1":
+                      self.h1 += 1
+                  if "id" in a:
+                      assert a["id"] not in self.ids, "Duplicate ID"
+                      self.ids.add(a["id"])
+                  if a.get("href", "").startswith("#"):
+                      self.fragments.append(a["href"][1:])
+          text = (root / "index.html").read_text(encoding="utf-8")
+          p = Page()
+          p.feed(text)
+          assert p.h1 == 1 and set(p.fragments) <= p.ids
+          canonical = "https://brajesh31-dev.github.io/SignalForge-AI/"
+          assert canonical in text and canonical in (root / "sitemap.xml").read_text()
+          assert canonical + "sitemap.xml" in (root / "robots.txt").read_text()
+          assert "SignalForge AI" in text and "Brajesh Kumar" in text
+          for name in expected:
+              assert (root / name).is_file()
+          print("Static showcase validation passed")
+          PY
+
+  deploy:
+    needs: validate
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.repository.has_pages == true }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Verify deployed page
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          curl --fail --silent --show-error --location --retry 6 --retry-delay 5 "$PAGE_URL" -o /tmp/signalforge.html
+          grep -q "SignalForge AI" /tmp/signalforge.html
+          curl --fail --silent --show-error --location "${PAGE_URL%/}/style.css" -o /dev/null
