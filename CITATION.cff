@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository."
+title: "GraphOne AI Signal Pipeline"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Brajesh
+repository-code: "https://github.com/brajesh31-dev/graphone-ai-signal-pipeline"
+url: "https://brajesh31.com/"
+license: MIT
+keywords:
+  - artificial intelligence
+  - data ingestion
+  - entity resolution
+  - Python
+  - Brajesh Kumar
+  - brajesh31
+  - brajesh31-dev
