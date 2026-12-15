@@ -451,7 +451,8 @@ See the full [troubleshooting guide](TROUBLESHOOTING.md) and [FAQ](FAQ.md).
 | [Configuration](docs/configuration.md) | Environment variables |
 | [Data schema](docs/data-schema.md) | Record contract and examples |
 | [LLM gateway](docs/llm-gateway.md) | Provider behavior |
-| [Operations](docs/OPERATIONS.md) | Runtime and export |
+| [Operations](docs/OPERATIONS.md) | Runtime, verified SQLite backups and safe spreadsheet exports |
+| [SQLite backup procedure](docs/OPERATIONS.md#back-up-and-verify-a-local-sqlite-snapshot) | Make and verify a private snapshot before maintenance |
 | [Testing](docs/testing.md) | Compatibility and verification |
 | [Deployment](docs/deployment.md) | Controlled execution |
 | [Maintenance](docs/maintenance.md) | Change and review procedures |
