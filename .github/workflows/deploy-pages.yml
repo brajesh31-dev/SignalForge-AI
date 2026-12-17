@@ -88,7 +88,7 @@ jobs:
           exit 1
       - name: Deploy GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - name: Verify deployed page
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
