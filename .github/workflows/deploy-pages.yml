@@ -57,7 +57,7 @@ jobs:
           print("Static showcase validation passed")
           PY
       - name: Upload validated public artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
